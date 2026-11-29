@@ -6,7 +6,7 @@ import org.springframework.test.context.ActiveProfiles;
 
 @SpringBootTest
 @ActiveProfiles("test")
-class ConstructioncompanyApplicationTests {
+class ConstructionCompanyApplicationTests {
 
   @Test
   void contextLoads() {}
