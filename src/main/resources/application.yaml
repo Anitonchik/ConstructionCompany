@@ -2,7 +2,7 @@ spring:
   application:
     name: constructioncompany
   config:
-    import: optional:file:./application-local.yaml
+    import: application-local.yaml
   liquibase:
     enabled: true
     drop-first: false
