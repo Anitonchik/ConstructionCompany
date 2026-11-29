@@ -22,41 +22,42 @@ import org.springframework.web.server.ResponseStatusException;
 @RequiredArgsConstructor
 public class AuthService {
 
-    private final UserRepository userRepository;
-    private final UserMapper userMapper;
-    private final PasswordEncoder passwordEncoder;
-    private final JwtService jwtService;
-    private final AuthenticationManager authenticationManager;
+  private final UserRepository userRepository;
+  private final UserMapper userMapper;
+  private final PasswordEncoder passwordEncoder;
+  private final JwtService jwtService;
+  private final AuthenticationManager authenticationManager;
 
-    @Transactional
-    public AuthRs register(UserRq rq) {
-        if (userRepository.findByEmail(rq.email()).isPresent()) {
-            throw new ResponseStatusException(HttpStatus.CONFLICT, "User with this email already exists");
-        }
-
-        UserEntity entity = userMapper.RqToEntity(rq);
-        entity.setUserRole(UserRole.CUSTOMER);
-        entity.setPassword(passwordEncoder.encode(rq.password()));
-
-        userRepository.save(entity);
-
-        String token = jwtService.generateToken(entity.getEmail());
-        UserRs userRs = userMapper.EntityToRs(entity);
-
-        return new AuthRs(token, userRs);
+  @Transactional
+  public AuthRs register(UserRq rq) {
+    if (userRepository.findByEmail(rq.email()).isPresent()) {
+      throw new ResponseStatusException(HttpStatus.CONFLICT, "User with this email already exists");
     }
 
-    public AuthRs login(AuthRq rq) {
-        authenticationManager.authenticate(
-                new UsernamePasswordAuthenticationToken(rq.email(), rq.password())
-        );
+    UserEntity entity = userMapper.RqToEntity(rq);
+    entity.setUserRole(UserRole.CUSTOMER);
+    entity.setPassword(passwordEncoder.encode(rq.password()));
 
-        UserEntity user = userRepository.findByEmail(rq.email())
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "User not found"));
+    userRepository.save(entity);
 
-        String token = jwtService.generateToken(user.getEmail());
-        UserRs userRs = userMapper.EntityToRs(user);
+    String token = jwtService.generateToken(entity.getEmail());
+    UserRs userRs = userMapper.EntityToRs(entity);
 
-        return new AuthRs(token, userRs);
-    }
+    return new AuthRs(token, userRs);
+  }
+
+  public AuthRs login(AuthRq rq) {
+    authenticationManager.authenticate(
+        new UsernamePasswordAuthenticationToken(rq.email(), rq.password()));
+
+    UserEntity user =
+        userRepository
+            .findByEmail(rq.email())
+            .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "User not found"));
+
+    String token = jwtService.generateToken(user.getEmail());
+    UserRs userRs = userMapper.EntityToRs(user);
+
+    return new AuthRs(token, userRs);
+  }
 }

@@ -16,15 +16,15 @@ import org.springframework.web.bind.annotation.RestController;
 @RequiredArgsConstructor
 public class AuthController {
 
-    private final AuthService authService;
+  private final AuthService authService;
 
-    @PostMapping("/register")
-    public ResponseEntity<AuthRs> register(@Valid @RequestBody UserRq rq) {
-        return ResponseEntity.status(HttpStatus.CREATED).body(authService.register(rq));
-    }
+  @PostMapping("/register")
+  public ResponseEntity<AuthRs> register(@Valid @RequestBody UserRq rq) {
+    return ResponseEntity.status(HttpStatus.CREATED).body(authService.register(rq));
+  }
 
-    @PostMapping("/login")
-    public ResponseEntity<AuthRs> login(@Valid @RequestBody AuthRq rq) {
-        return ResponseEntity.ok(authService.login(rq));
-    }
+  @PostMapping("/login")
+  public ResponseEntity<AuthRs> login(@Valid @RequestBody AuthRq rq) {
+    return ResponseEntity.ok(authService.login(rq));
+  }
 }
