@@ -1,15 +1,18 @@
 spring:
   application:
     name: constructioncompany
-
   config:
-    import: optional:application-local.yaml
-
+    import: optional:file:./application-local.yaml
   liquibase:
     enabled: true
     drop-first: false
     change-log: classpath:db/changelog/db.changelog-master.yaml
     default-schema: public
 
-  server:
-    port: 8081
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: TestSecretKeyForTestingPurposesOnlyMustBeAtLeast256BitsLongForHmacSha256Algorithm1234567890
+    expiration: 86400000
