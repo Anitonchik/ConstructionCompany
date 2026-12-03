@@ -1,0 +1,29 @@
+databaseChangeLog:
+  - changeSet:
+      id: 004-create-request-service-table
+      author: anita
+      comment: "Создание связующей таблицы между заявками и услугами"
+      changes:
+        - createTable:
+            tableName: request_service
+            columns:
+              - column:
+                  name: request_id
+                  type: BIGINT
+                  constraints:
+                    nullable: false
+                    foreignKeyName: fk_request_service_request
+                    references: requests(id)
+                    deleteCascade: true
+              - column:
+                  name: service_id
+                  type: BIGINT
+                  constraints:
+                    nullable: false
+                    foreignKeyName: fk_request_service_service
+                    references: services(id)
+                    deleteCascade: true
+        - addPrimaryKey:
+            columnNames: request_id, service_id
+            constraintName: pk_request_service
+            tableName: request_service
