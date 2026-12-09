@@ -4,8 +4,10 @@ import com.example.constructioncompany.entity.ProjectStatus;
 import com.example.constructioncompany.service.ProjectService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
+import org.springdoc.core.annotations.ParameterObject;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.data.web.PageableDefault;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -39,13 +41,17 @@ public class ProjectController {
   }
 
   @GetMapping
-  public ResponseEntity<Page<ProjectRs>> getAll(@PageableDefault(size = 10) Pageable pageable) {
+  public ResponseEntity<Page<ProjectRs>> getAll(
+          @ParameterObject
+          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC) Pageable pageable) {
     return ResponseEntity.ok(projectService.getAll(pageable));
   }
 
   @GetMapping("/user/{userId}")
   public ResponseEntity<Page<ProjectRs>> getAllByUser(
-      @PathVariable Long userId, @PageableDefault(size = 10) Pageable pageable) {
+      @PathVariable Long userId,
+      @ParameterObject
+      @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC) Pageable pageable) {
     return ResponseEntity.ok(projectService.getAllByUser(userId, pageable));
   }
 
