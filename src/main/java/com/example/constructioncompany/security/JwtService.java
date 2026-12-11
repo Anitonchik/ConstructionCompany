@@ -1,7 +1,6 @@
 package com.example.constructioncompany.security;
 
 import io.jsonwebtoken.Claims;
-import io.jsonwebtoken.ExpiredJwtException;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;
 import java.nio.charset.StandardCharsets;
@@ -46,12 +45,8 @@ public class JwtService {
   }
 
   public boolean isTokenValid(String token, String email) {
-    try {
-      final String username = extractUsername(token);
-      return (username.equals(email)) && !isTokenExpired(token);
-    } catch (ExpiredJwtException | IllegalArgumentException e) {
-      return false;
-    }
+    final String username = extractUsername(token);
+    return (username.equals(email)) && !isTokenExpired(token);
   }
 
   private boolean isTokenExpired(String token) {

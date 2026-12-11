@@ -3,10 +3,8 @@ package com.example.constructioncompany.api.service;
 import com.example.constructioncompany.service.ServiceService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.springdoc.core.annotations.ParameterObject;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
-import org.springframework.data.domain.Sort;
 import org.springframework.data.web.PageableDefault;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -38,10 +36,7 @@ public class ServiceController {
   }
 
   @GetMapping
-  public ResponseEntity<Page<ServiceRs>> getAll(
-      @ParameterObject
-          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC)
-          Pageable pageable) {
+  public ResponseEntity<Page<ServiceRs>> getAll(@PageableDefault(size = 10) Pageable pageable) {
     return ResponseEntity.ok(serviceService.getAll(pageable));
   }
 
