@@ -25,8 +25,6 @@ public class AuthController {
 
   @PostMapping("/login")
   public ResponseEntity<AuthRs> login(@Valid @RequestBody AuthRq rq) {
-    System.out.println(
-        "✅ ЗАПРОС НА ЛОГИН ДОШЕЛ ДО КОНТРОЛЛЕРА! Email: " + rq.email()); // <-- ДОБАВЬ ЭТ
     return ResponseEntity.ok(authService.login(rq));
   }
 }
