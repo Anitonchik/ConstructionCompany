@@ -13,7 +13,6 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.BadCredentialsException;
-import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
@@ -48,31 +47,33 @@ public class AuthService {
     return new AuthRs(token, userRs);
   }
 
-    public AuthRs login(AuthRq rq) {
-        System.out.println("🔍 Начало login. Email: " + rq.email());
+  public AuthRs login(AuthRq rq) {
+    System.out.println("🔍 Начало login. Email: " + rq.email());
 
-        UserEntity user = userRepository.findByEmail(rq.email())
-                .orElseThrow(() -> {
-                    System.out.println("❌ Пользователь с таким email НЕ НАЙДЕН в БД!");
-                    return new UsernameNotFoundException("User not found");
+    UserEntity user =
+        userRepository
+            .findByEmail(rq.email())
+            .orElseThrow(
+                () -> {
+                  System.out.println("❌ Пользователь с таким email НЕ НАЙДЕН в БД!");
+                  return new UsernameNotFoundException("User not found");
                 });
-        UserRs userRs = userMapper.EntityToRs(user);
+    UserRs userRs = userMapper.EntityToRs(user);
 
+    System.out.println("✅ Пользователь найден! Сравниваем пароли...");
 
-        System.out.println("✅ Пользователь найден! Сравниваем пароли...");
+    boolean isPasswordMatch = passwordEncoder.matches(rq.password(), user.getPassword());
+    System.out.println("🔑 Результат сравнения паролей: " + isPasswordMatch);
 
-        boolean isPasswordMatch = passwordEncoder.matches(rq.password(), user.getPassword());
-        System.out.println("🔑 Результат сравнения паролей: " + isPasswordMatch);
-
-        if (!isPasswordMatch) {
-            System.out.println("❌ ПАРОЛИ НЕ СОВПАДАЮТ!");
-            throw new BadCredentialsException("Неверный пароль");
-        }
-
-        // ... дальше генерация токена
-        String token = jwtService.generateToken(user.getEmail());
-        System.out.println("🎉 Токен успешно сгенерирован!");
-
-        return new AuthRs(token, userRs); // или как у тебя называется ответ
+    if (!isPasswordMatch) {
+      System.out.println("❌ ПАРОЛИ НЕ СОВПАДАЮТ!");
+      throw new BadCredentialsException("Неверный пароль");
     }
+
+    // ... дальше генерация токена
+    String token = jwtService.generateToken(user.getEmail());
+    System.out.println("🎉 Токен успешно сгенерирован!");
+
+    return new AuthRs(token, userRs); // или как у тебя называется ответ
+  }
 }

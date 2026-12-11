@@ -42,14 +42,16 @@ public class RequestController {
   public ResponseEntity<Page<RequestRs>> getByUser(
       @PathVariable Long userId,
       @ParameterObject
-      @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC) Pageable pageable) {
+          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC)
+          Pageable pageable) {
     return ResponseEntity.ok(requestService.getByUser(userId, pageable));
   }
 
   @GetMapping
   public ResponseEntity<Page<RequestRs>> getAll(
-          @ParameterObject
-          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC) Pageable pageable) {
+      @ParameterObject
+          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC)
+          Pageable pageable) {
     return ResponseEntity.ok(requestService.getAll(pageable));
   }
 

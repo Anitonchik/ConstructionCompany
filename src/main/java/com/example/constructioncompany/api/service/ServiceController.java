@@ -39,9 +39,9 @@ public class ServiceController {
 
   @GetMapping
   public ResponseEntity<Page<ServiceRs>> getAll(
-          @ParameterObject
-          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC) Pageable pageable
-  ) {
+      @ParameterObject
+          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC)
+          Pageable pageable) {
     return ResponseEntity.ok(serviceService.getAll(pageable));
   }
 

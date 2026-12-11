@@ -42,8 +42,9 @@ public class ProjectController {
 
   @GetMapping
   public ResponseEntity<Page<ProjectRs>> getAll(
-          @ParameterObject
-          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC) Pageable pageable) {
+      @ParameterObject
+          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC)
+          Pageable pageable) {
     return ResponseEntity.ok(projectService.getAll(pageable));
   }
 
@@ -51,7 +52,8 @@ public class ProjectController {
   public ResponseEntity<Page<ProjectRs>> getAllByUser(
       @PathVariable Long userId,
       @ParameterObject
-      @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC) Pageable pageable) {
+          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC)
+          Pageable pageable) {
     return ResponseEntity.ok(projectService.getAllByUser(userId, pageable));
   }
 

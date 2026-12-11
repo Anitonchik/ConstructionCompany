@@ -46,9 +46,9 @@ public class UserController {
 
   @GetMapping("/customers")
   public ResponseEntity<Page<UserRs>> getCustomers(
-          @ParameterObject
-          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC) Pageable pageable
-  ) {
+      @ParameterObject
+          @PageableDefault(page = 0, size = 10, sort = "id", direction = Sort.Direction.ASC)
+          Pageable pageable) {
     return ResponseEntity.ok(userService.getCustomers(pageable));
   }
 
