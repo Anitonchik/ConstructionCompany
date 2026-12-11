@@ -1,7 +1,8 @@
 package com.example.constructioncompany.integration.controller;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 import com.example.constructioncompany.api.auth.AuthRq;
 import com.example.constructioncompany.api.user.UserRq;
