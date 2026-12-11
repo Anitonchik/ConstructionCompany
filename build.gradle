@@ -9,6 +9,7 @@ plugins {
     id 'pl.allegro.tech.build.axion-release' version '1.20.1'
     id 'checkstyle'
     id 'com.github.spotbugs' version '6.0.9'
+    id 'io.qameta.allure' version '4.3.0'
 }
 
 group = 'com.example'

@@ -66,7 +66,15 @@
           uses: actions/upload-artifact@v4
           with:
             name: jacoco-report
-            path: build/reports/jacoco/test/html/
+            path: build/jacocoHtml/
+        - name: Generate Allure report
+          run: ./gradlew allureReport
+
+        - name: Upload Allure report
+          uses: actions/upload-artifact@v4
+          with:
+            name: allure-report
+            path: build/reports/allure-report/allureReport/
 
     build:
       runs-on: ubuntu-latest
