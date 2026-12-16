@@ -1,0 +1,385 @@
+---- AspectJ Properties ---
+AspectJ Compiler 1.9.25.1 built on Tuesday Dec 16, 2025 at 15:21:40 PST
+---- Dump Properties ---
+Dump file: ajcore.20261216.195036.476.txt
+Dump reason: abort
+Dump on exception: true
+Dump at exit condition: abort
+---- System Properties ---
+java.specification.version=21
+sun.cpu.isalist=amd64
+sun.jnu.encoding=Cp1251
+org.gradle.test.worker=1
+java.class.path=C:\\Users\\Anita\\.gradle\\caches\\9.7.1\\workerMain\\gradle-worker.jar;D:\\Study\\ConstructionCompany\\build\\classes\\java\\test;D:\\Study\\ConstructionCompany\\build\\classes\\java\\main;D:\\Study\\ConstructionCompany\\build\\resources\\main;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-data-jpa\\4.1.1\\e76828cd073e4eb1ae72fbcd07bf32c76baa76f6\\spring-boot-starter-data-jpa-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-liquibase\\4.1.1\\90f79bddef0895e0dabfb360f8cc6026eaf8378c\\spring-boot-starter-liquibase-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-security\\4.1.1\\6c8b67269e28642ac532a85fec1ea159847ab602\\spring-boot-starter-security-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-validation\\4.1.1\\2c08283aef7b9b22b8d0892bca1c54660383b574\\spring-boot-starter-validation-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-webmvc-test\\4.1.1\\52b76c091565aa2a4e1d1fb2a4a7d07f83b1708f\\spring-boot-starter-webmvc-test-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-webmvc\\4.1.1\\7d25a0b22f776c7cc0cc18a88188113400b2b011\\spring-boot-starter-webmvc-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-jackson-test\\4.1.1\\78ce2c2dcdd85bdc092f2a948d7407227a25dd2\\spring-boot-starter-jackson-test-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-jackson\\4.1.1\\f8cd6a81994a207a808564515e5104548d1967bb\\spring-boot-starter-jackson-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springdoc\\springdoc-openapi-starter-webmvc-ui\\3.2.0\\8363d95b9788c6d02b16e183487380ed676ed838\\springdoc-openapi-starter-webmvc-ui-3.2.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.jsonwebtoken\\jjwt-impl\\0.12.3\\e850d2b3f53bd82355cd9ee1c471054aa602b320\\jjwt-impl-0.12.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.jsonwebtoken\\jjwt-jackson\\0.12.3\\5e6d0e45441547d892d3273a4ce5dd042e91d162\\jjwt-jackson-0.12.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.jsonwebtoken\\jjwt-api\\0.12.3\\30b7de9176d17fa347eef14b85480825dab76b58\\jjwt-api-0.12.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.mapstruct\\mapstruct\\1.6.3\\416a2155212286d6a1c4cb3bb553c7dfd6a1a092\\mapstruct-1.6.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.postgresql\\postgresql\\42.7.13\\a6e1bd21b412d6ffb3df23cd13d507bc2cc9e37d\\postgresql-42.7.13.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-test\\4.1.1\\cee6e5200fbd742b1b7879636c74f1cf4eaa4009\\spring-boot-starter-test-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.security\\spring-security-test\\7.1.1\\2e7289365812b0e83ac9f2e3ec1e38d855658161\\spring-security-test-7.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.qameta.allure\\allure-junit5\\2.29.0\\68b8307150b9da7f5f61f6b80736f39e6d453574\\allure-junit5-2.29.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.h2database\\h2\\2.4.240\\686180ad33981ad943fdc0ab381e619b2c2fdfe5\\h2-2.4.240.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-jdbc\\4.1.1\\6159a34f1463c146ad1d0b4f6532a61a9fc9f5b5\\spring-boot-starter-jdbc-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-tomcat\\4.1.1\\8a7b2b2fd2ec40ed7e56359fb68c9a8b5fde315c\\spring-boot-starter-tomcat-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springdoc\\springdoc-openapi-starter-webmvc-api\\3.2.0\\a8737be27c1477fb2c592d661138c3e6540512cf\\springdoc-openapi-starter-webmvc-api-3.2.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springdoc\\springdoc-openapi-starter-common\\3.2.0\\721e86da457328d2dcd760a0f522c9d01ee3da82\\springdoc-openapi-starter-common-3.2.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter\\4.1.1\\50fe6a89fa4fd26e7caaec909ab1c4cc9afde5d4\\spring-boot-starter-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-data-jpa\\4.1.1\\6bb039309f539b4f9b14e7398eafcca08a60fd23\\spring-boot-data-jpa-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-liquibase\\4.1.1\\bad0787b11e653e960b87db09f436da0c5f9b09a\\spring-boot-liquibase-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-hibernate\\4.1.1\\79c857acd2f8716f53ee68f371d708372547e04a\\spring-boot-hibernate-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-jpa\\4.1.1\\bff6408ab9a9083e608320ceeeec4462cb31be78\\spring-boot-jpa-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-jdbc\\4.1.1\\dde73b8622725ac440d5f3e88c2d41194085564a\\spring-boot-jdbc-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-security\\4.1.1\\8f08145264d1a224c4b9c865d60e47f62f4dd85f\\spring-boot-security-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.security\\spring-security-web\\7.1.1\\449685cf2be4029b1200f1d0860a15caa5c2d05b\\spring-security-web-7.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.security\\spring-security-config\\7.1.1\\6aadefb4acc552578b28f0b95908158861bea08\\spring-security-config-7.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.security\\spring-security-core\\7.1.1\\c0373b564151af7a3001ccfbea589bf37dd6dc3b\\spring-security-core-7.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.data\\spring-data-jpa\\4.1.1\\44e75d6aaa629c40e03277eddacb2ed5ddd10955\\spring-data-jpa-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-webmvc-test\\4.1.1\\1efa2dd846aa2bba1d25b044eaaafc48233ee582\\spring-boot-webmvc-test-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-webmvc\\4.1.1\\3057d155bc66412ad906ecdd488e0fd617589151\\spring-boot-webmvc-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-webmvc\\7.0.9\\53b41e6290df1a75fe0e0d16608c80a93bb63bdd\\spring-webmvc-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-validation\\4.1.1\\e4a77e095430ec3b9f4c2382c1521fd07750d0f6\\spring-boot-validation-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-resttestclient\\4.1.1\\82f15f0bebacc85a80afc731f44ccc3fb81648c\\spring-boot-resttestclient-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-http-converter\\4.1.1\\886e76307151a64c8710c61e02a2323ab883b87c\\spring-boot-http-converter-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-jackson\\4.1.1\\1defff7e3f9dda050f26e98da3285b4321920dc1\\spring-boot-jackson-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-test-autoconfigure\\4.1.1\\52be383185ba0d720c7c16843f5caeca22261e06\\spring-boot-test-autoconfigure-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-test\\4.1.1\\6fef3db2967684a0a9079f302fb765bc346cd133\\spring-boot-test-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-autoconfigure\\4.1.1\\53c1c604301b4183faa480a5b9f2fd86a2f043c3\\spring-boot-autoconfigure-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-data-commons\\4.1.1\\90a5dd56b22c624c8d7eedda11c57f6bc737dc72\\spring-boot-data-commons-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-sql\\4.1.1\\1699846d0a6959d415f06ee76371d48e968d0d3e\\spring-boot-sql-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-transaction\\4.1.1\\efb4297a46ffad58e3047604c5f4cdc07440c554\\spring-boot-transaction-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-servlet\\4.1.1\\76881b573c8639708ce3d520b428209335f007fc\\spring-boot-servlet-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-tomcat-runtime\\4.1.1\\397ae80a471fa432ef858230c7d52498ee20ecd\\spring-boot-starter-tomcat-runtime-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-tomcat\\4.1.1\\61450290ced8f16d8d00308f1aa81423d7660dc2\\spring-boot-tomcat-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-web-server\\4.1.1\\d1eb8e523013ac3939ae59adc5335a3de704d11b\\spring-boot-web-server-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-persistence\\4.1.1\\34e6dd1adfbce5de427957588683d607865c76c7\\spring-boot-persistence-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot\\4.1.1\\f958dfcba9bc998459cd7862894aa69220645c44\\spring-boot-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-context\\7.0.9\\7eb8e01ecf1633ddd4d64ca184194f967b6bc0aa\\spring-context-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-aop\\7.0.9\\35f68fd8cdf30444e18835cec152f2619c4c46c7\\spring-aop-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.webjars\\swagger-ui\\5.34.0\\ef172923d68f81dcc74463f14b64314de6fd5842\\swagger-ui-5.34.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.webjars\\webjars-locator-lite\\1.1.4\\4326893d9dc7c44c8e1e6e5ed75ac5e3701d0912\\webjars-locator-lite-1.1.4.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.fasterxml.jackson.dataformat\\jackson-dataformat-yaml\\2.21.5\\1fd64970533dd220f32c4a686a5c0f13243c740b\\jackson-dataformat-yaml-2.21.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.fasterxml.jackson.datatype\\jackson-datatype-jsr310\\2.21.5\\2f8d061404266c0edbdd5674131ed689b6d84491\\jackson-datatype-jsr310-2.21.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.fasterxml.jackson.core\\jackson-core\\2.21.5\\7ec0c8bf8402fa998f64b2009632d6566a42ceb7\\jackson-core-2.21.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.fasterxml.jackson.core\\jackson-databind\\2.21.5\\84924990b468233a28214ae2c505a9ec24cd6ea6\\jackson-databind-2.21.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.checkerframework\\checker-qual\\3.55.1\\3d40699936a66b2d4c1f759f2f1a0446c8cf64fc\\checker-qual-3.55.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.jayway.jsonpath\\json-path\\2.10.0\\e1a0b2e6db75401181c9c1c64c6d155ca5c6d608\\json-path-2.10.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.hibernate.orm\\hibernate-core\\7.4.5.Final\\38682c980381214df8aa66bec69d183bf91e2926\\hibernate-core-7.4.5.Final.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.swagger.core.v3\\swagger-core-jakarta\\2.2.55\\5fab7a2e1df29cfe3ae569f8b96a3534f5ca15a3\\swagger-core-jakarta-2.2.55.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.glassfish.jaxb\\jaxb-runtime\\4.0.9\\500c199572538675d2819c938fbafe34935d8d6b\\jaxb-runtime-4.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.glassfish.jaxb\\jaxb-core\\4.0.9\\3f32ec949d109d666fa30994223d1c25a47b105f\\jaxb-core-4.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\jakarta.xml.bind\\jakarta.xml.bind-api\\4.0.5\\161811f36cad3c65991502e80317f2f6703361df\\jakarta.xml.bind-api-4.0.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\net.minidev\\json-smart\\2.6.0\\5f858a43a325a8673da6869ab2bc787a1bcb2244\\json-smart-2.6.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.assertj\\assertj-core\\3.27.7\\2f4f64f054c9d618d4b1d89e7611559f5e2cfff7\\assertj-core-3.27.7.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.awaitility\\awaitility\\4.3.0\\f0c0bc1e404e500bab3f498b922eaedeae1c0207\\awaitility-4.3.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.hamcrest\\hamcrest\\3.0\\8fd9b78a8e6a6510a078a9e30e9e86a6035cfaf7\\hamcrest-3.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.mockito\\mockito-junit-jupiter\\5.23.0\\e66b5f34ffea58bf4388aba58f66a209daeba4fd\\mockito-junit-jupiter-5.23.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.junit.jupiter\\junit-jupiter-engine\\6.0.3\\e26f7e17d06cfc85ba7643b5ad00c87d5f2084dd\\junit-jupiter-engine-6.0.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.junit.jupiter\\junit-jupiter-params\\6.0.3\\6cd3efadd171a3ddd70413868a9c3af988a45907\\junit-jupiter-params-6.0.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.junit.jupiter\\junit-jupiter-api\\6.0.3\\2e6cfb62db85350179f0408ed5270f7cdf8cefda\\junit-jupiter-api-6.0.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.qameta.allure\\allure-jupiter\\2.35.5\\fbcf1a330a76bae8c16e272e82a20fab30bddcbe\\allure-jupiter-2.35.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.qameta.allure\\allure-junit-platform\\2.35.5\\8ff5171d53b0b487712f25b5be7ed4467bb9a88\\allure-junit-platform-2.35.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.junit.platform\\junit-platform-launcher\\6.0.3\\4a721cdd640ebdaa4c6850f5eee0b0377cf698b0\\junit-platform-launcher-6.0.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.junit.platform\\junit-platform-engine\\6.0.3\\101305612e7daa4ce978d3ba73fd02dd4a5f22d9\\junit-platform-engine-6.0.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.junit.platform\\junit-platform-commons\\6.0.3\\1093a7faa2ba47c28aa83f378d9a2083463bb20c\\junit-platform-commons-6.0.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.junit.jupiter\\junit-jupiter\\6.0.3\\da72f4bc0feccbca639b901ace26e3a62512ebec\\junit-jupiter-6.0.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.mockito\\mockito-core\\5.23.0\\a5cf3cf244300e4cd05f779827cf50d373a8460e\\mockito-core-5.23.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.skyscreamer\\jsonassert\\1.5.3\\aaa43e0823d2a0e106e8754d6a9c4ab24e05e9bc\\jsonassert-1.5.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-test\\7.0.9\\6c7a684b41d69ad6e46b9bd14ad03a8ff6257adf\\spring-test-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-orm\\7.0.9\\6e3089628cb98c4b8498d4b0c9ff0df17de6afb\\spring-orm-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-jdbc\\7.0.9\\b1cfa486ba259e5fc93c67db9ad199ac44ac2f6d\\spring-jdbc-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-web\\7.0.9\\c42f4ce0cded1526527296726c4ed30335dfaa10\\spring-web-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.data\\spring-data-commons\\4.1.1\\8b6450be618ed20a5f9a0065de23a5b9abb37808\\spring-data-commons-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-tx\\7.0.9\\4912434272ba05818632fe87844532ae98a4af40\\spring-tx-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-beans\\7.0.9\\2bee42fa948a5f32761fd0838de3baa1f51c0225\\spring-beans-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-expression\\7.0.9\\9452ece85b97fa3e208046cc3a7e985c314b0034\\spring-expression-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-core\\7.0.9\\e03c619fc5b26931973277f5ba65ae47967a20e3\\spring-core-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.xmlunit\\xmlunit-core\\2.11.0\\85521d7f60fb599a4ac1bdec0d19628c3a264156\\xmlunit-core-2.11.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.boot\\spring-boot-starter-logging\\4.1.1\\c6831fe833182419def54db4c41fc34ce71f4fc5\\spring-boot-starter-logging-4.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\jakarta.annotation\\jakarta.annotation-api\\3.0.0\\54f928fadec906a99d558536756d171917b9d936\\jakarta.annotation-api-3.0.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.liquibase\\liquibase-core\\5.0.3\\2a2b324d218a847ec8fa688b75bc58d0b09f38e2\\liquibase-core-5.0.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.yaml\\snakeyaml\\2.6\\2bc14918a2f8d5414749ab12d0c590cd3198b8c1\\snakeyaml-2.6.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.zaxxer\\HikariCP\\7.0.2\\c2b43c946b86a14a96342379e22b004c56c6166d\\HikariCP-7.0.2.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework\\spring-aspects\\7.0.9\\c1a59e3288b75d061034da5a9af4e254d9cd4c82\\spring-aspects-7.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.tomcat.embed\\tomcat-embed-el\\11.0.24\\3eafa072a45e67081452e56576ab4fe68b525fb5\\tomcat-embed-el-11.0.24.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.hibernate.validator\\hibernate-validator\\9.1.3.Final\\1873374b24290d273160e998cb57bfe0f0a5d584\\hibernate-validator-9.1.3.Final.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\tools.jackson.core\\jackson-core\\3.1.5\\ccd7eb3269b8d33bc097b36770f367cdfe2f1150\\jackson-core-3.1.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\tools.jackson.core\\jackson-databind\\3.1.5\\782178f0b1fe088803c03b85eb9a406f60519044\\jackson-databind-3.1.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.micrometer\\micrometer-observation\\1.17.1\\24c0b05bc06a9ab6f4e09a48949b6eccc179ca15\\micrometer-observation-1.17.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.micrometer\\micrometer-commons\\1.17.1\\b1c3fdea68c5a81495cf1c16cf2905c5ad9f30d2\\micrometer-commons-1.17.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.jspecify\\jspecify\\1.0.1\\3d60fd98eb8ade73004f4195c37b6317e02cf3d7\\jspecify-1.0.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.fasterxml.jackson.core\\jackson-annotations\\2.21\\b1bc1868bf02dc0bd6c7836257a036a331005309\\jackson-annotations-2.21.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\ch.qos.logback\\logback-classic\\1.5.38\\bc5873cb4a7f502ce18ce2977d98ad26b9f96444\\logback-classic-1.5.38.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.logging.log4j\\log4j-to-slf4j\\2.25.5\\bafb12d62913815e040218e34c80d75ad6db09c1\\log4j-to-slf4j-2.25.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.slf4j\\jul-to-slf4j\\2.0.18\\79739c98001d5c9d078d087d5a348ec9e474ec8f\\jul-to-slf4j-2.0.18.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.qameta.allure\\allure-assertj\\2.35.5\\b52c55dfe89f7056feb473026900e4dc0d6d5481\\allure-assertj-2.35.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.qameta.allure\\allure-test-filter\\2.35.5\\6207848735bb345a4a9b4894578b00256a67a95b\\allure-test-filter-2.35.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.qameta.allure\\allure-java-commons\\2.35.5\\abc8d2d4fa37a2368ddce840aa350ae9981f2e3d\\allure-java-commons-2.35.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.slf4j\\slf4j-api\\2.0.18\\78a9e7a37cd6360e0b818e86341b24123d28d4df\\slf4j-api-2.0.18.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.eclipse.angus\\angus-activation\\2.0.3\\7f80607ea5014fef0b1779e6c33d63a88a45a563\\angus-activation-2.0.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\jakarta.activation\\jakarta.activation-api\\2.1.4\\9e5c2a0d75dde71a0bedc4dbdbe47b78a5dc50f8\\jakarta.activation-api-2.1.4.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\net.minidev\\accessors-smart\\2.6.0\\2d96f1d9b6ab7f13261aa81b15703574185747a0\\accessors-smart-2.6.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\net.bytebuddy\\byte-buddy\\1.18.11\\8fcc3779ff85fae5164cd1b977798ca1af388e06\\byte-buddy-1.18.11.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\net.bytebuddy\\byte-buddy-agent\\1.18.11\\82212e5b3633e7a65fca8bec525762cfb6c9bae4\\byte-buddy-agent-1.18.11.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.objenesis\\objenesis\\3.3\\1049c09f1de4331e8193e579448d0916d75b7631\\objenesis-3.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.vaadin.external.google\\android-json\\0.0.20131108.vaadin1\\fa26d351fe62a6a17f5cda1287c1c6110dec413f\\android-json-0.0.20131108.vaadin1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\commons-logging\\commons-logging\\1.3.6\\63e78ca6cd446c0ad166d14f03ed99e7efb3896d\\commons-logging-1.3.6.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.springframework.security\\spring-security-crypto\\7.1.1\\5356e8056e4dcb18b12550c422fb12e0c8e742ae\\spring-security-crypto-7.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.antlr\\antlr4-runtime\\4.13.2\\fc3db6d844df652a3d5db31c87fa12757f13691d\\antlr4-runtime-4.13.2.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.aspectj\\aspectjweaver\\1.9.25.1\\a713c790da4d794c7dfb542b550d4e44898d5e23\\aspectjweaver-1.9.25.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.opencsv\\opencsv\\5.12.0\\bc55d53c0961f8b191c96276e778a9ec67f7dd58\\opencsv-5.12.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-collections4\\4.5.0\\e5cf89f0c6e132fc970bd9a465fdcb8dbe94f75a\\commons-collections4-4.5.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-text\\1.15.0\\9899093aa40f0199d6c39b131b8f087cdb37e399\\commons-text-1.15.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.commons\\commons-lang3\\3.20.0\\65897b3e5731220962e659e001904af3c3cbeba9\\commons-lang3-3.20.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\commons-io\\commons-io\\2.22.0\\5b1e18bc0ad651ed878029d83f88d9c8189fd51e\\commons-io-2.22.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\jakarta.validation\\jakarta.validation-api\\3.1.1\\ec8622148afc5564235d17af80ea80288d0e7f92\\jakarta.validation-api-3.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.hibernate.models\\hibernate-models\\1.1.1\\c890a4cc781fd8720e0e2613b4a24b33cdaa80a1\\hibernate-models-1.1.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.jboss.logging\\jboss-logging\\3.6.3.Final\\1cc9f976725720bb4a66f80af3e3aa6b9890d969\\jboss-logging-3.6.3.Final.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.fasterxml\\classmate\\1.7.3\\f61c7e7b81e9249b0f6a05914eff9d54fb09f4a0\\classmate-1.7.3.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.tomcat.embed\\tomcat-embed-websocket\\11.0.24\\8cd43556888f042c90115d54b124a4648f2b413f\\tomcat-embed-websocket-11.0.24.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.tomcat.embed\\tomcat-embed-core\\11.0.24\\172bb449cba1a8ffcffa249727907602a4cc899\\tomcat-embed-core-11.0.24.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.ow2.asm\\asm\\9.7.1\\f0ed132a49244b042cd0e15702ab9f2ce3cc8436\\asm-9.7.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.opentest4j\\opentest4j\\1.3.0\\152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e\\opentest4j-1.3.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\ch.qos.logback\\logback-core\\1.5.38\\7b1d133b29bf42ff268cf3f71d1308b80480fb8d\\logback-core-1.5.38.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.logging.log4j\\log4j-api\\2.25.5\\6c80ea65e41f7858f7e15cb390c98c36167c7b3a\\log4j-api-2.25.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\jakarta.persistence\\jakarta.persistence-api\\3.2.0\\bb75a113f3fa191c2c7ee7b206d8e674251b3129\\jakarta.persistence-api-3.2.0.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\jakarta.inject\\jakarta.inject-api\\2.0.1\\4c28afe1991a941d7702fe1362c365f0a8641d1e\\jakarta.inject-api-2.0.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\jakarta.transaction\\jakarta.transaction-api\\2.0.1\\51a520e3fae406abb84e2e1148e6746ce3f80a1a\\jakarta.transaction-api-2.0.1.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.swagger.core.v3\\swagger-annotations-jakarta\\2.2.55\\a8af2e7fdca945d8871316e84a9b3154694e26ba\\swagger-annotations-jakarta-2.2.55.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.swagger.core.v3\\swagger-models-jakarta\\2.2.55\\1c0f2d4ce28c69ad62a5e4de705aa67e1c55e935\\swagger-models-jakarta-2.2.55.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\io.qameta.allure\\allure-model\\2.35.5\\e3ffd6c198b7a9f350411dfe8647f3ac851c82ba\\allure-model-2.35.5.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\org.glassfish.jaxb\\txw2\\4.0.9\\70325ebdebca3e7aae1dfa395fd41fc25d8a6f4e\\txw2-4.0.9.jar;C:\\Users\\Anita\\.gradle\\caches\\modules-2\\files-2.1\\com.sun.istack\\istack-commons-runtime\\4.1.2\\18ec117c85f3ba0ac65409136afa8e42bc74e739\\istack-commons-runtime-4.1.2.jar
+java.vm.vendor=Oracle Corporation
+sun.arch.data.model=64
+user.variant=
+java.vendor.url=https://java.oracle.com/
+user.timezone=Europe/Astrakhan
+org.jboss.logging.provider=slf4j
+java.vm.specification.version=21
+os.name=Windows 11
+APPLICATION_NAME=constructioncompany
+user.country=RU
+sun.java.launcher=SUN_STANDARD
+sun.boot.library.path=C:\Program Files\Java\jdk-21\bin
+sun.java.command=worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 1'
+jdk.debug=release
+allure.results.directory=D:\Study\ConstructionCompany\build\allure-results
+sun.cpu.endian=little
+user.home=C:\Users\Anita
+user.language=ru
+java.specification.vendor=Oracle Corporation
+java.version.date=2025-10-21
+java.home=C:\Program Files\Java\jdk-21
+file.separator=\
+java.vm.compressedOopsMode=32-bit
+line.separator=
+
+java.vm.specification.vendor=Oracle Corporation
+java.specification.name=Java Platform API Specification
+FILE_LOG_CHARSET=UTF-8
+java.awt.headless=true
+user.script=
+sun.management.compiler=HotSpot 64-Bit Tiered Compilers
+java.runtime.version=21.0.9+7-LTS-338
+user.name=Anita
+stdout.encoding=Cp1251
+path.separator=;
+os.version=10.0
+java.runtime.name=Java(TM) SE Runtime Environment
+file.encoding=UTF-8
+java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+java.vendor.url.bug=https://bugreport.java.com/bugreport/
+java.io.tmpdir=C:\Users\Anita\AppData\Local\Temp\
+java.version=21.0.9
+user.dir=D:\Study\ConstructionCompany
+os.arch=amd64
+java.vm.specification.name=Java Virtual Machine Specification
+PID=18668
+org.gradle.internal.worker.tmpdir=D:\Study\ConstructionCompany\build\tmp\test\work
+sun.os.patch.level=
+CONSOLE_LOG_CHARSET=UTF-8
+native.encoding=Cp1251
+java.library.path=C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python314\Scripts\;C:\Python314\;C:\Windows\System32\HWAudioDriver;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\WINDOWS\system32\config\systemprofile\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\ProgramData\chocolatey\bin;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\AmneziaWG\;C:\Program Files\dotnet\;C:\Users\Anita\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\Anita\AppData\Local\Programs\Python\Python311\;C:\Users\Anita\AppData\Local\Microsoft\WindowsApps;C:\Users\Anita\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Anita\AppData\Local\Programs\IntelliJ IDEA Community Edition 2025.2.5\bin;C:\Users\Anita\AppData\Roaming\npm;C:\Program Files\gradle-9.0.0\bin;C:\Program Files\JetBrains\PyCharm 2025.2.5\bin;C:\Program Files\Java\jdk-21\bin;C:\Program Files\gradle-9.2.1\bin;C:\Users\Anita\.dotnet\tools;C:\Users\Anita\AppData\Local\Programs\Python\Python313;C:\Users\Anita\AppData\Local\Programs\Python\Python313\Scripts;C:\Program Files\ffmpeg-2026-07-23-git-80eb9e99b9-full_build\bin;C:\Users\Anita\AppData\Local\Python\bin;C:\Program Files\Android\Android Studio\bin;C:\Users\Anita\.lmstudio\bin;C:\Users\Anita\.dotnet\tools;C:\Users\Anita\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Program Files\Pixar\RenderManProServer-27.3\bin;;.
+junit.jupiter.extensions.autodetection.enabled=true
+java.vm.info=mixed mode, sharing
+stderr.encoding=Cp1251
+java.vendor=Oracle Corporation
+java.vm.version=21.0.9+7-LTS-338
+sun.io.unicode.encoding=UnicodeLittle
+java.class.version=65.0
+LOGGED_APPLICATION_NAME=[constructioncompany] 
+---- Command Line ---
+Empty
+---- Full Classpath ---
+Empty
+---- Compiler Messages ---
+info AspectJ Weaver Version 1.9.25.1 built on Tuesday Dec 16, 2025 at 15:21:40 PST
+info register classloader jdk.internal.loader.ClassLoaders$AppClassLoader@2c7b84de
+info using configuration file:/C:/Users/Anita/.gradle/caches/modules-2/files-2.1/org.springframework/spring-aspects/7.0.9/c1a59e3288b75d061034da5a9af4e254d9cd4c82/spring-aspects-7.0.9.jar!/META-INF/aop.xml
+info using configuration file:/C:/Users/Anita/.gradle/caches/modules-2/files-2.1/io.qameta.allure/allure-junit-platform/2.35.5/8ff5171d53b0b487712f25b5be7ed4467bb9a88/allure-junit-platform-2.35.5.jar!/META-INF/aop-ajc.xml
+info using configuration file:/C:/Users/Anita/.gradle/caches/modules-2/files-2.1/io.qameta.allure/allure-assertj/2.35.5/b52c55dfe89f7056feb473026900e4dc0d6d5481/allure-assertj-2.35.5.jar!/META-INF/aop-ajc.xml
+abort trouble in: 
+class org.springframework.boot.jdbc.DataSourceBuilder$ComboPooledDataSourceProperties extends org.springframework.boot.jdbc.DataSourceBuilder$MappedDataSourceProperties:
+  void <init>():
+                    LDC #8.$jacocoData Ljava/lang/Object;
+                    CHECKCAST [Z
+                    ASTORE_2
+                    ALOAD_0     // Lorg/springframework/boot/jdbc/DataSourceBuilder$ComboPooledDataSourceProperties; this   (line 682)
+                    INVOKESPECIAL org.springframework.boot.jdbc.DataSourceBuilder$MappedDataSourceProperties.<init> ()V
+    constructor-execution(void org.springframework.boot.jdbc.DataSourceBuilder$ComboPooledDataSourceProperties.<init>())
+    |               ALOAD_2
+    |               ICONST_0
+    |               ICONST_1
+    |               BASTORE
+    |               ALOAD_0     // Lorg/springframework/boot/jdbc/DataSourceBuilder$ComboPooledDataSourceProperties; this   (line 683)
+    |               GETSTATIC org.springframework.boot.jdbc.DataSourceBuilder$DataSourceProperty.URL Lorg/springframework/boot/jdbc/DataSourceBuilder$DataSourceProperty;
+    |               INVOKEDYNAMIC #0.get ()Lorg/springframework/boot/jdbc/DataSourceBuilder$Getter;
+    |               INVOKEDYNAMIC #1.set ()Lorg/springframework/boot/jdbc/DataSourceBuilder$Setter;
+    |               INVOKEVIRTUAL org.springframework.boot.jdbc.DataSourceBuilder$ComboPooledDataSourceProperties.add (Lorg/springframework/boot/jdbc/DataSourceBuilder$DataSourceProperty;Lorg/springframework/boot/jdbc/DataSourceBuilder$Getter;Lorg/springframework/boot/jdbc/DataSourceBuilder$Setter;)V
+    |               ALOAD_2
+    |               ICONST_1
+    |               ICONST_1
+    |               BASTORE
+    |               ALOAD_0     // Lorg/springframework/boot/jdbc/DataSourceBuilder$ComboPooledDataSourceProperties; this   (line 684)
+    |               GETSTATIC org.springframework.boot.jdbc.DataSourceBuilder$DataSourceProperty.DRIVER_CLASS_NAME Lorg/springframework/boot/jdbc/DataSourceBuilder$DataSourceProperty;
+    |               INVOKEDYNAMIC #2.get ()Lorg/springframework/boot/jdbc/DataSourceBuilder$Getter;
+    |               ALOAD_0     // Lorg/springframework/boot/jdbc/DataSourceBuilder$ComboPooledDataSourceProperties; this
+    |               INVOKEDYNAMIC #3.set (Lorg/springframework/boot/jdbc/DataSourceBuilder$ComboPooledDataSourceProperties;)Lorg/springframework/boot/jdbc/DataSourceBuilder$Setter;
+    |               INVOKEVIRTUAL org.springframework.boot.jdbc.DataSourceBuilder$ComboPooledDataSourceProperties.add (Lorg/springframework/boot/jdbc/DataSourceBuilder$DataSourceProperty;Lorg/springframework/boot/jdbc/DataSourceBuilder$Getter;Lorg/springframework/boot/jdbc/DataSourceBuilder$Setter;)V
+    |               ALOAD_2
+    |               ICONST_2
+    |               ICONST_1
+    |               BASTORE
+    |               ALOAD_0     // Lorg/springframework/boot/jdbc/DataSourceBuilder$ComboPooledDataSourceProperties; this   (line 685)
+    |               GETSTATIC org.springframework.boot.jdbc.DataSourceBuilder$DataSourceProperty.USERNAME Lorg/springframework/boot/jdbc/DataSourceBuilder$DataSourceProperty;
+    |               INVOKEDYNAMIC #4.get ()Lorg/springframework/boot/jdbc/DataSourceBuilder$Getter;
+    |               INVOKEDYNAMIC #5.set ()Lorg/springframework/boot/jdbc/DataSourceBuilder$Setter;
+    |               INVOKEVIRTUAL org.springframework.boot.jdbc.DataSourceBuilder$ComboPooledDataSourceProperties.add (Lorg/springframework/boot/jdbc/DataSourceBuilder$DataSourceProperty;Lorg/springframework/boot/jdbc/DataSourceBuilder$Getter;Lorg/springframework/boot/jdbc/DataSourceBuilder$Setter;)V
+    |               ALOAD_2
+    |               ICONST_3
+    |               ICONST_1
+    |               BASTORE
+    |               ALOAD_0     // Lorg/springframework/boot/jdbc/DataSourceBuilder$ComboPooledDataSourceProperties; this   (line 686)
+    |               GETSTATIC org.springframework.boot.jdbc.DataSourceBuilder$DataSourceProperty.PASSWORD Lorg/springframework/boot/jdbc/DataSourceBuilder$DataSourceProperty;
+    |               INVOKEDYNAMIC #6.get ()Lorg/springframework/boot/jdbc/DataSourceBuilder$Getter;
+    |               INVOKEDYNAMIC #7.set ()Lorg/springframework/boot/jdbc/DataSourceBuilder$Setter;
+    |               INVOKEVIRTUAL org.springframework.boot.jdbc.DataSourceBuilder$ComboPooledDataSourceProperties.add (Lorg/springframework/boot/jdbc/DataSourceBuilder$DataSourceProperty;Lorg/springframework/boot/jdbc/DataSourceBuilder$Getter;Lorg/springframework/boot/jdbc/DataSourceBuilder$Setter;)V
+    |               ALOAD_2   (line 687)
+    |               ICONST_4
+    |               ICONST_1
+    |               BASTORE
+    |               RETURN
+    constructor-execution(void org.springframework.boot.jdbc.DataSourceBuilder$ComboPooledDataSourceProperties.<init>())
+  end void <init>()
+
+  private void setDriverClass(com.mchange.v2.c3p0.ComboPooledDataSource, String):
+                    LDC #8.$jacocoData Ljava/lang/Object;
+                    CHECKCAST [Z
+                    ASTORE 4
+    catch java.beans.PropertyVetoException -> E0
+    |               ALOAD_1     // Lcom/mchange/v2/c3p0/ComboPooledDataSource; dataSource   (line 691)
+    |               ALOAD_2     // Ljava/lang/String; driverClass
+    |               INVOKEVIRTUAL com.mchange.v2.c3p0.ComboPooledDataSource.setDriverClass (Ljava/lang/String;)V
+    catch java.beans.PropertyVetoException -> E0
+                    GOTO L0   (line 695)
+                E0: ASTORE 5   (line 693)
+                    ALOAD 4
+                    ICONST_5
+                    ICONST_1
+                    BASTORE
+                    NEW java.lang.IllegalArgumentException   (line 694)
+                    DUP
+                    ALOAD 5     // Ljava/beans/PropertyVetoException; ex
+                    INVOKESPECIAL java.lang.IllegalArgumentException.<init> (Ljava/lang/Throwable;)V
+                    ALOAD 4
+                    BIPUSH 6
+                    ICONST_1
+                    BASTORE
+                    ATHROW
+                L0: ALOAD 4   (line 696)
+                    BIPUSH 7
+                    ICONST_1
+                    BASTORE
+                    RETURN
+  end private void setDriverClass(com.mchange.v2.c3p0.ComboPooledDataSource, String)
+
+  private static boolean[] $jacocoInit(java.lang.invoke.MethodHandles$Lookup, String, Class):
+                    GETSTATIC java.lang.$JaCoCo.data Ljava/lang/Object;
+                    ICONST_3
+                    ANEWARRAY java.lang.Object
+                    DUP
+                    ICONST_0
+                    LDC2_W -2520585307241350464
+                    INVOKESTATIC java.lang.Long.valueOf (J)Ljava/lang/Long;
+                    AASTORE
+                    DUP
+                    ICONST_1
+                    LDC "org/springframework/boot/jdbc/DataSourceBuilder$ComboPooledDataSourceProperties"
+                    AASTORE
+                    DUP
+                    ICONST_2
+                    BIPUSH 8
+                    INVOKESTATIC java.lang.Integer.valueOf (I)Ljava/lang/Integer;
+                    AASTORE
+                    DUP_X1
+                    INVOKEVIRTUAL java.lang.Object.equals (Ljava/lang/Object;)Z
+                    POP
+                    ICONST_0
+                    AALOAD
+                    CHECKCAST [Z
+                    ARETURN
+  end private static boolean[] $jacocoInit(java.lang.invoke.MethodHandles$Lookup, String, Class)
+
+end class org.springframework.boot.jdbc.DataSourceBuilder$ComboPooledDataSourceProperties
+ -- (IllegalStateException) org.aspectj.weaver.MissingResolvedTypeWithKnownSignature) (typeBindings={T=com.mchange.v2.c3p0.ComboPooledDataSource})
+org.aspectj.weaver.MissingResolvedTypeWithKnownSignature) (typeBindings={T=com.mchange.v2.c3p0.ComboPooledDataSource})
+java.lang.IllegalStateException: org.aspectj.weaver.MissingResolvedTypeWithKnownSignature) (typeBindings={T=com.mchange.v2.c3p0.ComboPooledDataSource})
+	at org.aspectj.weaver.BoundedReferenceType.parameterize(BoundedReferenceType.java:112)
+	at org.aspectj.weaver.ResolvedType.parameterize(ResolvedType.java:2549)
+	at org.aspectj.weaver.ResolvedMemberImpl.parameterize(ResolvedMemberImpl.java:897)
+	at org.aspectj.weaver.ResolvedMemberImpl.parameterizedWith(ResolvedMemberImpl.java:789)
+	at org.aspectj.weaver.ResolvedMemberImpl.parameterizedWith(ResolvedMemberImpl.java:742)
+	at org.aspectj.weaver.ReferenceType.getDeclaredMethods(ReferenceType.java:865)
+	at org.aspectj.weaver.ResolvedType$MethodGetterIncludingItds.get(ResolvedType.java:271)
+	at org.aspectj.weaver.ResolvedType$MethodGetterIncludingItds.get(ResolvedType.java:268)
+	at org.aspectj.weaver.Iterators$4$1.hasNext(Iterators.java:213)
+	at org.aspectj.weaver.Iterators$4.hasNext(Iterators.java:230)
+	at org.aspectj.weaver.ResolvedType.lookupResolvedMember(ResolvedType.java:642)
+	at org.aspectj.weaver.JoinPointSignatureIterator.findSignaturesFromSupertypes(JoinPointSignatureIterator.java:192)
+	at org.aspectj.weaver.JoinPointSignatureIterator.hasNext(JoinPointSignatureIterator.java:68)
+	at org.aspectj.weaver.patterns.SignaturePattern.matches(SignaturePattern.java:317)
+	at org.aspectj.weaver.patterns.KindedPointcut.matchInternal(KindedPointcut.java:202)
+	at org.aspectj.weaver.patterns.Pointcut.match(Pointcut.java:137)
+	at org.aspectj.weaver.patterns.AndPointcut.matchInternal(AndPointcut.java:56)
+	at org.aspectj.weaver.patterns.Pointcut.match(Pointcut.java:137)
+	at org.aspectj.weaver.patterns.OrPointcut.matchInternal(OrPointcut.java:60)
+	at org.aspectj.weaver.patterns.Pointcut.match(Pointcut.java:137)
+	at org.aspectj.weaver.ShadowMunger.match(ShadowMunger.java:113)
+	at org.aspectj.weaver.Advice.match(Advice.java:113)
+	at org.aspectj.weaver.bcel.BcelAdvice.match(BcelAdvice.java:158)
+	at org.aspectj.weaver.bcel.BcelClassWeaver.match(BcelClassWeaver.java:3336)
+	at org.aspectj.weaver.bcel.BcelClassWeaver.match(BcelClassWeaver.java:2716)
+	at org.aspectj.weaver.bcel.BcelClassWeaver.weave(BcelClassWeaver.java:483)
+	at org.aspectj.weaver.bcel.BcelClassWeaver.weave(BcelClassWeaver.java:103)
+	at org.aspectj.weaver.bcel.BcelWeaver.weave(BcelWeaver.java:1709)
+	at org.aspectj.weaver.bcel.BcelWeaver.weaveWithoutDump(BcelWeaver.java:1653)
+	at org.aspectj.weaver.bcel.BcelWeaver.weaveAndNotify(BcelWeaver.java:1420)
+	at org.aspectj.weaver.bcel.BcelWeaver.weave(BcelWeaver.java:1189)
+	at org.aspectj.weaver.tools.WeavingAdaptor.getWovenBytes(WeavingAdaptor.java:574)
+	at org.aspectj.weaver.tools.WeavingAdaptor.weaveClass(WeavingAdaptor.java:398)
+	at org.aspectj.weaver.loadtime.Aj.preProcess(Aj.java:122)
+	at org.aspectj.weaver.loadtime.ClassPreProcessorAgentAdapter.transform(ClassPreProcessorAgentAdapter.java:51)
+	at java.instrument/java.lang.instrument.ClassFileTransformer.transform(ClassFileTransformer.java:244)
+	at java.instrument/sun.instrument.TransformerManager.transform(TransformerManager.java:188)
+	at java.instrument/sun.instrument.InstrumentationImpl.transform(InstrumentationImpl.java:610)
+	at java.base/java.lang.ClassLoader.defineClass1(Native Method)
+	at java.base/java.lang.ClassLoader.defineClass(ClassLoader.java:1027)
+	at java.base/java.security.SecureClassLoader.defineClass(SecureClassLoader.java:150)
+	at java.base/jdk.internal.loader.BuiltinClassLoader.defineClass(BuiltinClassLoader.java:862)
+	at java.base/jdk.internal.loader.BuiltinClassLoader.findClassOnClassPathOrNull(BuiltinClassLoader.java:760)
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClassOrNull(BuiltinClassLoader.java:681)
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:639)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at org.springframework.boot.jdbc.DataSourceBuilder$MappedDataSourceProperties.lookupPooled(DataSourceBuilder.java:408)
+	at org.springframework.boot.jdbc.DataSourceBuilder$MappedDataSourceProperties.forType(DataSourceBuilder.java:390)
+	at org.springframework.boot.jdbc.DataSourceBuilder.findType(DataSourceBuilder.java:249)
+	at org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration$PooledDataSourceAvailableCondition.getMatchOutcome(DataSourceAutoConfiguration.java:119)
+	at org.springframework.boot.autoconfigure.condition.AbstractNestedCondition$MemberOutcomes.getConditionOutcome(AbstractNestedCondition.java:197)
+	at org.springframework.boot.autoconfigure.condition.AbstractNestedCondition$MemberOutcomes.<init>(AbstractNestedCondition.java:191)
+	at org.springframework.boot.autoconfigure.condition.AbstractNestedCondition$MemberConditions.lambda$getMatchOutcomes$0(AbstractNestedCondition.java:171)
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:986)
+	at org.springframework.util.MultiValueMapAdapter.forEach(MultiValueMapAdapter.java:174)
+	at java.base/java.util.Collections$UnmodifiableMap.forEach(Collections.java:1707)
+	at org.springframework.boot.autoconfigure.condition.AbstractNestedCondition$MemberConditions.getMatchOutcomes(AbstractNestedCondition.java:171)
+	at org.springframework.boot.autoconfigure.condition.AbstractNestedCondition$MemberMatchOutcomes.<init>(AbstractNestedCondition.java:80)
+	at org.springframework.boot.autoconfigure.condition.AbstractNestedCondition.getMatchOutcome(AbstractNestedCondition.java:65)
+	at org.springframework.boot.autoconfigure.condition.SpringBootCondition.matches(SpringBootCondition.java:47)
+	at org.springframework.context.annotation.ConditionEvaluator.shouldSkip(ConditionEvaluator.java:100)
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:249)
+	at org.springframework.context.annotation.ConfigurationClassParser.processMemberClasses(ConfigurationClassParser.java:430)
+	at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:311)
+	at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:285)
+	at org.springframework.context.annotation.ConfigurationClassParser.processImports(ConfigurationClassParser.java:636)
+	at org.springframework.context.annotation.ConfigurationClassParser$DeferredImportSelectorGroupingHandler.lambda$processGroupImports$0(ConfigurationClassParser.java:866)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.context.annotation.ConfigurationClassParser$DeferredImportSelectorGroupingHandler.processGroupImports(ConfigurationClassParser.java:862)
+	at org.springframework.context.annotation.ConfigurationClassParser$DeferredImportSelectorHandler.process(ConfigurationClassParser.java:833)
+	at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:200)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:452)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:316)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:795)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:603)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$2(SpringBootContextLoader.java:155)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1465)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:600)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:155)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:114)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:247)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.lambda$loadContext$0(DefaultCacheAwareContextLoaderDelegate.java:167)
+	at org.springframework.test.context.cache.DefaultContextCache.put(DefaultContextCache.java:214)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:160)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:128)
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200)
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:242)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$1(ClassBasedTestDescriptor.java:423)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:428)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$0(ClassBasedTestDescriptor.java:422)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:422)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$0(ClassBasedTestDescriptor.java:334)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:333)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$1(ClassBasedTestDescriptor.java:322)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$0(ClassBasedTestDescriptor.java:321)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:27)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$0(TestMethodTestDescriptor.java:127)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:126)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$0(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:144)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:93)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:48)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$0(InterceptingLauncher.java:41)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:40)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:48)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestDefinitionProcessor$CollectThenExecuteTestDefinitionConsumer.processAllTestDefinitions(JUnitPlatformTestDefinitionProcessor.java:206)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestDefinitionProcessor$CollectThenExecuteTestDefinitionConsumer.access$000(JUnitPlatformTestDefinitionProcessor.java:123)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestDefinitionProcessor.stop(JUnitPlatformTestDefinitionProcessor.java:117)
+	at org.gradle.api.internal.tasks.testing.SuiteTestDefinitionProcessor.stop(SuiteTestDefinitionProcessor.java:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.gradle.internal.dispatch.MethodInvocation.invokeOn(MethodInvocation.java:77)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:28)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:19)
+	at org.gradle.internal.dispatch.ContextClassLoaderDispatch.dispatch(ContextClassLoaderDispatch.java:33)
+	at org.gradle.internal.dispatch.ProxyDispatchAdapter$DispatchingInvocationHandler.invoke(ProxyDispatchAdapter.java:88)
+	at jdk.proxy2/jdk.proxy2.$Proxy6.stop(Unknown Source)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker$3.run(TestWorker.java:195)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.executeAndMaintainThreadName(TestWorker.java:126)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:103)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:63)
+	at org.gradle.process.internal.worker.child.ActionExecutionWorker.execute(ActionExecutionWorker.java:56)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:122)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:72)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
+

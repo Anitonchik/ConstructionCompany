@@ -61,12 +61,18 @@ tasks.withType(SpotBugsTask).configureEach {
 
 tasks.named('test') {
     useJUnitPlatform()
-    finalizedBy jacocoTestReport  // ← ДОБАВИТЬ: автоматически генерировать отчет после тестов
+    finalizedBy jacocoTestReport
+    jvmArgs = jvmArgs.findAll { !it.contains('aspectjweaver') }
 }
 
-// JaCoCo конфигурация
 jacoco {
     toolVersion = "0.8.11"
+}
+
+allure {
+    adapter {
+        aspectjWeaver.set(false)
+    }
 }
 
 tasks.named('jacocoTestReport') {
@@ -79,7 +85,6 @@ tasks.named('jacocoTestReport') {
         html.outputLocation = layout.buildDirectory.dir('jacocoHtml')
     }
 
-    // Исключения из отчета (опционально)
     classDirectories.setFrom(
             files(classDirectories.files.collect {
                 fileTree(dir: it, exclude: [
