@@ -9,6 +9,7 @@ plugins {
     id 'pl.allegro.tech.build.axion-release' version '1.20.1'
     id 'checkstyle'
     id 'com.github.spotbugs' version '6.0.9'
+    id 'io.qameta.allure' version '4.3.0'
 }
 
 group = 'com.example'
@@ -60,12 +61,19 @@ tasks.withType(SpotBugsTask).configureEach {
 
 tasks.named('test') {
     useJUnitPlatform()
-    finalizedBy jacocoTestReport  // ← ДОБАВИТЬ: автоматически генерировать отчет после тестов
+    finalizedBy jacocoTestReport
+    jvmArgs = jvmArgs.findAll { !it.contains('aspectjweaver') }
 }
 
-// JaCoCo конфигурация
 jacoco {
     toolVersion = "0.8.11"
+}
+
+allure {
+    version = "2.42.1"
+    adapter {
+        aspectjWeaver.set(false)
+    }
 }
 
 tasks.named('jacocoTestReport') {
@@ -78,7 +86,6 @@ tasks.named('jacocoTestReport') {
         html.outputLocation = layout.buildDirectory.dir('jacocoHtml')
     }
 
-    // Исключения из отчета (опционально)
     classDirectories.setFrom(
             files(classDirectories.files.collect {
                 fileTree(dir: it, exclude: [
